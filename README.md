@@ -26,9 +26,3 @@ This GitHub profile serves as a comprehensive portfolio of my academic trajector
 
 ---
 
-### 🔬 Featured Academic Research
-
-**[☕ Coffee Bean Variety Classification via Micro-expression Analysis](link-to-your-repo-here)**
-* **Context:** Core component of my ongoing scientific research group activities. 
-* **Description:** Investigating the application of Computer Vision and deep learning architectures to analyze and classify complex visual characteristics ("micro-expressions") of coffee beans.
-* **Methodology:** Utilizing **PyTorch** for model architecture design and **NumPy/Pandas** for rigorous data manipulation, preprocessing, and exploratory data analysis. The project emphasizes academic rigor, including structured literature reviews utilizing strict Harvard-style citations.
