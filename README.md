@@ -5,7 +5,7 @@ I am a Computer Science & Engineering undergraduate based in Vietnam with a **de
 
 * 🔭 **I’m currently researching:** Coffee Bean Variety Classification via Micro-expression Analysis using PyTorch and Computer Vision.
 * 🌱 **I’m currently deep-diving into:** Model Quantization, TensorRT, and the mathematical foundations of Deep Learning.
-* 💬 **Ask me about:** Python, C++, Data Structures, and Object-Oriented Programming.
+* 💬 **Ask me about:** Python, C++, Data Structures, and Model Quantization.
 * 📫 **How to reach me:** [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:[bxt1711@gmail.com]) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/[việt-anh-hoàng-a8028a415])
 
 This GitHub profile serves as a comprehensive portfolio of my academic trajectory. It houses my coursework implementations, independent research projects, and algorithmic experiments, reflecting my commitment to continuous learning and technical excellence.
